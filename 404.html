@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Snakeode köçdü</title>
+<link rel="canonical" href="https://snakeode.pages.dev/">
+<script>
+(async () => {
+  const to = 'https://snakeode.pages.dev/' + (location.hash || '');
+  try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
+  try { for (const k of await caches.keys()) await caches.delete(k); } catch {}
+  location.replace(to);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://snakeode.pages.dev/"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0d1117;color:#e6edf3;font:18px system-ui,sans-serif;text-align:center}a{color:#58a6ff}</style></head>
+<body><p>Snakeode yeni ünvandadır:<br><a href="https://snakeode.pages.dev/">snakeode.pages.dev</a></p></body></html>
